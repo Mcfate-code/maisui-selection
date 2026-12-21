@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="麦穗选品是一款本地运行的个人选品助手，通过多多进宝接口按关键词查询商品、价格和优惠券。">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <title>麦穗选品 · 个人选品助手</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: #f7f5ee; color: #173531; font: 16px/1.65 system-ui, sans-serif; }
+    .wrap { width: min(100% - 48px, 63rem); margin-inline: auto; }
+    header { display: flex; align-items: center; gap: .7rem; padding-block: 1.5rem; font-weight: 700; }
+    header img { width: 38px; height: 38px; border-radius: 10px; }
+    .hero { display: grid; grid-template-columns: 1fr 12.5rem; align-items: center; gap: 2rem; padding: clamp(2rem, 7vw, 5rem); border-radius: 24px; color: #fff5de; background: #07564d; }
+    .hero img { display: block; width: 100%; height: auto; border: 1px solid #ffffff40; border-radius: 20%; }
+    .intro { color: #e6b96d; margin: 0; font-size: .9rem; font-weight: 700; }
+    h1 { margin: .25rem 0 .7rem; font-size: clamp(2.7rem, 8vw, 5rem); line-height: 1.15; }
+    .hero p:last-child { max-width: 30rem; margin-bottom: 0; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding-block: 1rem 1.5rem; }
+    article { padding: 1.35rem; border: 1px solid #deded1; border-radius: 16px; background: #fcfbf6; }
+    h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+    article p { margin: 0; color: #4e635d; }
+    footer { border-top: 1px solid #deded1; padding-block: 1rem 2rem; color: #4e635d; font-size: .9rem; }
+    @media (max-width: 650px) {
+      .wrap { width: calc(100% - 32px); }
+      .hero { grid-template-columns: 1fr; gap: 1.25rem; }
+      .hero img { grid-row: 1; width: 76px; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap"><img src="./icon.png" alt="" width="38" height="38">麦穗选品</header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="intro">个人选品助手</p>
+        <h1 id="title">麦穗选品</h1>
+        <p>在本机通过多多进宝接口按关键词查询商品，查看接口返回的价格和优惠券信息，为选品提供参考。</p>
+      </div>
+      <img src="./icon.png" alt="" width="260" height="260">
+    </section>
+    <section class="features" aria-label="查询内容">
+      <article><h2>关键词搜商品</h2><p>输入品类或商品名称，查找相关商品。</p></article>
+      <article><h2>查看商品价格</h2><p>查看接口返回的价格，作为筛选参考。</p></article>
+      <article><h2>查看优惠券</h2><p>查看接口返回的优惠券信息，具体使用条件以平台页面为准。</p></article>
+    </section>
+  </main>
+  <footer class="wrap">工具目前仅供个人在本机使用，尚未开放在线查询。</footer>
+</body>
+</html>
